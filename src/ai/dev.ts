@@ -1,1 +1,5 @@
-// Flows will be imported for their side effects in this file.
+import { config } from 'dotenv';
+config();
+
+import '@/ai/flows/personalized-financial-advice-based-on-schemes.ts';
+import '@/ai/flows/recommend-relevant-schemes.ts';
